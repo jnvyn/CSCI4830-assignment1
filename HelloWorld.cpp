@@ -1,6 +1,7 @@
 // Simple C++ program to display "Hello World" 
-// Header file for input output functions 
-#include<iostream>  
+// Author: Janny Nguyen <janvyngu@gmail.com>
+// Header file for input output functions
+#include<iostream>
   
 using namespace std; 
   
